@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome to 박예닮's Homepage (22200304) - Style 2</title>
+  <!-- Custom CSS -->
+  <style>
+    body {
+      font-family: Verdana, sans-serif;
+      margin: 20px;
+      background-color: #fafafa;
+      color: #333;
+    }
+
+    h1 {
+      color: green;
+    }
+
+    nav {
+      margin: 10px 0;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    nav ul li {
+      display: inline-block;
+      margin-right: 5px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      padding: 5px 10px;
+      background-color: #444;
+      color: white;
+      border-radius: 3px;
+    }
+
+    nav ul li a.active {
+      background-color: green;
+    }
+
+    h2, h3 {
+      color: green;
+    }
+
+    .sidebar {
+      background-color: lightgray;
+      border: 1px solid #999;
+      padding: 10px;
+      margin-top: 15px;
+    }
+
+    footer {
+      margin-top: 20px;
+      padding: 5px;
+      background-color: #eee;
+      text-align: center;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to 박예닮's Homepage (22200304)</h1>
+
+  <nav>
+    <ul>
+      <li><a href="style1.html">Stylesheet 1</a></li>
+      <li><a href="style2.html" class="active">Stylesheet 2</a></li>
+      <li><a href="style3.html">Stylesheet 3</a></li>
+      <li><a href="style4.html">Stylesheet 4</a></li>
+      <li><a href="index.html">No Stylesheet</a></li>
+    </ul>
+  </nav>
+
+  <h2>Same Page Different Stylesheets</h2>
+  <p>This is a demonstration of how different stylesheets can change the layout of your HTML page...</p>
+
+  <h3>No Styles</h3>
+  <p>This page uses DIV elements to group different sections of the HTML page...</p>
+  <p><a href="index.html">No Stylesheet</a></p>
+
+  <div class="sidebar">
+    <h3>Side-Bar</h3>
+    <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit...</p>
+  </div>
+
+  <footer>
+    Lorem ipsum dolor sit amet, consectetuer adipiscing elit...
+  </footer>
+</body>
+</html>
